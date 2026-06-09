@@ -131,7 +131,6 @@
                         <label><i class="fa-solid fa-bed me-1 text-warning"></i> Kategori/Tipe Kamar</label>
                         <select class="form-select shadow-sm">
                             <option selected>Semua Tipe Kamar Pilihan</option>
-                            <option value="Standard">Kamar Standard</option>
                             <option value="Deluxe">Kamar Deluxe</option>
                             <option value="Suite">Suite Room</option>
                         </select>

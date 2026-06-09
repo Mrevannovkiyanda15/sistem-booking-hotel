@@ -67,7 +67,7 @@ public function storeRegister(Request $request)
 {
     // Validasi inputan agar tidak ada email atau NIK ganda yang bikin error database
     $request->validate([
-        'nik' => 'required|unique:tamus,nik|max:20|numeric',
+        'nik' => 'required|unique:tamus,nik|max:16|numeric',
         'name' => 'required|string|max:255',
         'nomor_telepon' => 'required|string|max:20|numeric',
         'email' => 'required|email|unique:users,email|unique:tamus,email',

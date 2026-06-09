@@ -25,14 +25,13 @@
                     </div>
 
                     <div class="col-md-12">
-                        <div class="alert alert-info py-2 d-flex align-items-center mb-0" style="font-size: 13px;">
+                        <div class="alert alert-warning py-2 d-flex align-items-center mb-0" style="font-size: 13px;">
                             <i class="fa-solid fa-circle-info me-2"></i> Sistem mencatat reservasi atas nama akun Anda secara otomatis: <strong>{{ auth()->user()->name }}</strong>
                         </div>
                     </div>
-
                     <div class="col-md-12"><hr class="text-muted my-1"></div>
                     
-                    <div class="col-md-12">
+                    <div class="col-md-12"> 
                         <label class="form-label fw-bold text-dark mb-2">Kamar yang Anda Pesan</label>
                         <div class="p-3 border border-warning rounded-3 bg-light d-flex align-items-center justify-content-between shadow-sm">
                             <div>
